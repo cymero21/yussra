@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Good Morning, Yussra</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="wrap">
+
+    <!-- drifting petals -->
+    <svg class="petal" style="left:9%;--dx:45px;--spin:170deg;animation-duration:9s;animation-delay:0s" width="16" height="21" viewBox="0 0 16 21"><ellipse cx="8" cy="10.5" rx="6" ry="10.5" fill="#F4C0D1" opacity=".85" transform="rotate(-18 8 10.5)"/></svg>
+    <svg class="petal" style="left:28%;--dx:-35px;--spin:230deg;animation-duration:11s;animation-delay:2s" width="13" height="17" viewBox="0 0 13 17"><ellipse cx="6.5" cy="8.5" rx="5" ry="8.5" fill="#ED93B1" opacity=".65" transform="rotate(20 6.5 8.5)"/></svg>
+    <svg class="petal" style="left:50%;--dx:55px;--spin:155deg;animation-duration:8s;animation-delay:3.8s" width="15" height="20" viewBox="0 0 15 20"><ellipse cx="7.5" cy="10" rx="5.5" ry="10" fill="#F5C4B3" opacity=".75" transform="rotate(-8 7.5 10)"/></svg>
+    <svg class="petal" style="left:68%;--dx:-28px;--spin:260deg;animation-duration:10s;animation-delay:1.2s" width="12" height="16" viewBox="0 0 12 16"><ellipse cx="6" cy="8" rx="4.5" ry="8" fill="#F4C0D1" opacity=".7" transform="rotate(28 6 8)"/></svg>
+    <svg class="petal" style="left:83%;--dx:-42px;--spin:190deg;animation-duration:9.5s;animation-delay:5s" width="14" height="18" viewBox="0 0 14 18"><ellipse cx="7" cy="9" rx="5.5" ry="9" fill="#FAC775" opacity=".55" transform="rotate(-12 7 9)"/></svg>
+    <svg class="petal" style="left:40%;--dx:30px;--spin:210deg;animation-duration:12s;animation-delay:6.5s" width="11" height="15" viewBox="0 0 11 15"><ellipse cx="5.5" cy="7.5" rx="4" ry="7.5" fill="#ED93B1" opacity=".6" transform="rotate(35 5.5 7.5)"/></svg>
+    <svg class="petal" style="left:18%;--dx:60px;--spin:145deg;animation-duration:10.5s;animation-delay:8s" width="14" height="18" viewBox="0 0 14 18"><ellipse cx="7" cy="9" rx="5" ry="9" fill="#F4C0D1" opacity=".7" transform="rotate(-25 7 9)"/></svg>
+    <svg class="petal" style="left:76%;--dx:-50px;--spin:175deg;animation-duration:8.5s;animation-delay:9.5s" width="12" height="16" viewBox="0 0 12 16"><ellipse cx="6" cy="8" rx="4.5" ry="8" fill="#F5C4B3" opacity=".65" transform="rotate(10 6 8)"/></svg>
+
+    <!-- flower -->
+    <div class="flower-wrap">
+      <svg class="flower" width="96" height="96" viewBox="0 0 96 96">
+        <g transform="translate(48,48)">
+          <ellipse rx="11" ry="22" cy="-19" fill="#F4C0D1" transform="rotate(0)"/>
+          <ellipse rx="11" ry="22" cy="-19" fill="#ED93B1" opacity=".8" transform="rotate(51.4)"/>
+          <ellipse rx="11" ry="22" cy="-19" fill="#F4C0D1" transform="rotate(102.8)"/>
+          <ellipse rx="11" ry="22" cy="-19" fill="#ED93B1" opacity=".8" transform="rotate(154.2)"/>
+          <ellipse rx="11" ry="22" cy="-19" fill="#F4C0D1" transform="rotate(205.7)"/>
+          <ellipse rx="11" ry="22" cy="-19" fill="#ED93B1" opacity=".8" transform="rotate(257.1)"/>
+          <ellipse rx="11" ry="22" cy="-19" fill="#F4C0D1" transform="rotate(308.5)"/>
+          <circle r="15" fill="#FAC775"/>
+          <circle r="10" fill="#EF9F27" opacity=".5"/>
+          <circle r="6" fill="#FAC775"/>
+          <circle r="3" fill="#fff" opacity=".5"/>
+        </g>
+      </svg>
+    </div>
+
+    <!-- greeting -->
+    <p id="greeting" class="label anim-1"></p>
+    <h1 class="name anim-2">Yussra</h1>
+    <p class="tagline anim-3">
+      I hope your morning is soft and warm 
+
+    <div class="divider anim-4"></div>
+
+    <!-- love note -->
+    <div class="note anim-5">
+      <p>
+        You might be wondering why i built this, but i'm only trying to show you
+        how much i care about you and how much you mean to me.
+      </p>
+      <p>
+        it's been a while since i connected with a girl as gorgeous and breath-taking
+        as you, and i just want you to know that you are so special to me and that i am so lucky to have you in my life.
+      </p>
+      <p>
+        So before you start your day, remember that you're my favourite notification, and the best part of my day,
+        And i hope to see you soon. love you.
+      </p>
+    </div>
+
+    <!-- time section -->
+    <div class="time-section anim-6">
+      <svg class="heart" width="18" height="16" viewBox="0 0 18 16">
+        <path d="M9 14.5C9 14.5 1 9.5 1 4.5C1 2.6 2.6 1 4.5 1C6 1 7.4 1.9 8.1 3.1C8.5 3.8 9.5 3.8 9.9 3.1C10.6 1.9 12 1 13.5 1C15.4 1 17 2.6 17 4.5C17 9.5 9 14.5 9 14.5Z" fill="#ED93B1"/>
+      </svg>
+      <p id="opened-at" class="opened-at"></p>
+      <p id="clock" class="clock"></p>
+      <p id="elapsed" class="elapsed"></p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
